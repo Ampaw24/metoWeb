@@ -15,13 +15,13 @@ export default function Hero() {
       {/* fill = stretch to cover the whole section */}
       {/* object-cover = crop the image nicely without stretching */}
       {/* Replace "hero-bg.jpg" with your own image file placed in the /public folder */}
-      <Image
+      {/* <Image
         src="/hero-bg.jpg"
         alt="Hero background"
         fill
         className="object-cover"
         priority
-      />
+      /> */}
 
       {/* ── DARK OVERLAY ── */}
       {/* This sits on top of the image to darken it so text is readable */}
